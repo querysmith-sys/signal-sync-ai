@@ -1,6 +1,6 @@
 # SignalSyncAI
 
-A site that shows the use of ably transport to  make durable stream
+A site that shows the use of ably transport to make durable stream
 
 ## Basic Architecture
 
