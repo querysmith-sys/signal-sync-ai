@@ -1,5 +1,7 @@
 import { SignIn } from "@clerk/nextjs";
 
 export default function Page() {
-  return <SignIn />;
+  // redirect to home
+  //TODO: fix redirect issue after login
+  return <SignIn forceRedirectUrl="/" />;
 }
