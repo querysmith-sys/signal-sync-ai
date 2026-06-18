@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@ably/ai-transport':
-        specifier: ^0.1.0
-        version: 0.1.0(ably@2.21.0(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react@19.2.4)
+        specifier: ^0.2.0
+        version: 0.2.0(ably@2.22.1(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react@19.2.4)
       '@clerk/nextjs':
         specifier: ^7.4.0
         version: 7.4.0(next@16.2.6(@babel/core@7.29.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
@@ -18,8 +18,8 @@ importers:
         specifier: ^2.6.0
         version: 2.6.0
       ably:
-        specifier: ^2.21.0
-        version: 2.21.0(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+        specifier: ^2.22.1
+        version: 2.22.1(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       next:
         specifier: 16.2.6
         version: 16.2.6(@babel/core@7.29.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
@@ -72,9 +72,9 @@ importers:
 
 packages:
 
-  '@ably/ai-transport@0.1.0':
-    resolution: {integrity: sha512-3H3R/BdZZNC9l9nTZC/Kb+bDawBU10IvwDBZKmLgK+cG5+pB/euPzrQ4z+p0t2KSQILBdeQKyishyp1Sn+pC4g==}
-    engines: {node: '>=20.0.0'}
+  '@ably/ai-transport@0.2.0':
+    resolution: {integrity: sha512-viNb1+rCZAu94zQOLUgWr51Prm0GJ/ilWy+IBSsDoDZvLzQyEyEYbkInkihPsaZ75ezXH002pOKTbpI10W9r7A==}
+    engines: {node: '>=22.0.0'}
     peerDependencies:
       ably: ^2.21.0
       ai: ^6
@@ -891,8 +891,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  ably@2.21.0:
-    resolution: {integrity: sha512-Zgs3O/hqhnTEoXeV1WxoQeLaww58JbnDVFbVeEDj2kCHeuLPeavTbyf2NQBkxAM3jooN5mILaP0PDm79NOcpKw==}
+  ably@2.22.1:
+    resolution: {integrity: sha512-ZiVeP9LsgDCuBDmUyWiYaWVERdXWRSxBLuKYTL06v8FxiCvHy+ic7iqOv/Xe45mhdyEuniE56rmyxIN58IcCUQ==}
     engines: {node: '>=16'}
     peerDependencies:
       react: '>=16.8.0'
@@ -2506,9 +2506,9 @@ packages:
 
 snapshots:
 
-  '@ably/ai-transport@0.1.0(ably@2.21.0(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react@19.2.4)':
+  '@ably/ai-transport@0.2.0(ably@2.22.1(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react@19.2.4)':
     dependencies:
-      ably: 2.21.0(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+      ably: 2.22.1(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
     optionalDependencies:
       react: 19.2.4
 
@@ -3241,7 +3241,7 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.12.2':
     optional: true
 
-  ably@2.21.0(react-dom@19.2.4(react@19.2.4))(react@19.2.4):
+  ably@2.22.1(react-dom@19.2.4(react@19.2.4))(react@19.2.4):
     dependencies:
       '@ably/msgpack-js': 0.4.1
       dequal: 2.0.3

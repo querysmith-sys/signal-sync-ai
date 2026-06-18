@@ -10,9 +10,10 @@ export async function GET() {
   }
   // generate  token Request using ably sdk
   const ably = new Ably.Rest({ key: process.env.ABLY_API_KEY });
+  const channel = ably.channels.get(`chat-${userId}`);
   const TokenRequest = await ably.auth.createTokenRequest({
     clientId: userId,
-    capability: { userId: ["subscribe"] },
+    capability: { channel: ["subscribe", "publish"] },
   });
   return NextResponse.json(TokenRequest, { status: 200 });
 }

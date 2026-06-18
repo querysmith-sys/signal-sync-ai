@@ -15,10 +15,10 @@
     ]
   },
   "dependencies": {
-    "@ably/ai-transport": "^0.1.0",
+    "@ably/ai-transport": "^0.2.0",
     "@clerk/nextjs": "^7.4.0",
     "@google/genai": "^2.6.0",
-    "ably": "^2.21.0",
+    "ably": "^2.22.1",
     "next": "16.2.6",
     "react": "19.2.4",
     "react-dom": "19.2.4"
